@@ -5,8 +5,11 @@ on:
   pull_request:
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Pinned to 24.04: ubuntu-latest moved to 26.04, which has no Python 3.9.
+    # 3.9 stays in the matrix because it is the Mac's built-in python3 (used by the weekly sync).
+    runs-on: ubuntu-24.04
     strategy:
+      fail-fast: false
       matrix:
         python: ['3.9', '3.12']
     name: unittest (Python ${{ matrix.python }})
