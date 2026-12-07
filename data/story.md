@@ -1,23 +1,23 @@
 ## The headline
-Netflix borrowing didn't just creep this week, it got expensive. NFLX utilization rose another 0.4 points to 59.4%, and the borrow rate jumped 10.72 points to 77% a year, while every other token's rate stayed flat.
+Netflix borrowing grew for another week with fewer people doing it. NFLX utilization rose 0.43 points to 59.8%, its biggest weekly gain so far, as 235 more tokens were borrowed, while the number of borrowers slipped again to 10,760. The borrow rate held at 77% a year.
 
 ## What the chain shows
-**NFLX.** 34.6 points above the peer median utilization of 24.8%, with 215 more tokens borrowed this week. Borrowers still outnumber lenders, 10,789 to 4,456, and there are slightly fewer of both than last week, so the extra borrowing came from bigger positions, not more borrowers. Lenders now earn 40.1%.
+**NFLX.** 35 points above the peer median utilization of 24.8%, and the only token still moving. Lenders also thinned to 4,452 and earn 40.1%. Its latest transfers were almost all faucet handouts (99.5%), with no lending activity in the sample, so the borrowing happened in fewer, larger moves.
 
-**AMD.** Second at 41.4% utilization and a 6.4% borrow APR. It's again the busiest token: 66.5% of its latest transfers weren't faucet handouts, 25.1 an hour, 10.04 times the peer median. But all 133 of those transfers came from just 5 addresses. That's a bot, not interest.
+**AMD.** Second at 41.5% utilization and a 6.4% borrow APR. Still the busiest token: 77% of its latest transfers weren't faucet handouts, 28.8 an hour, 12 times the peer median. This week that came from 14 addresses, up from 5 last week, so it's broader, but still narrow.
 
-**AMZN.** Sitting exactly on the peer median: 24.8% utilization and a 3.9% borrow APR.
+**AMZN.** On the peer median again: 24.8% utilization and a 3.9% borrow APR.
 
-**PLTR.** 24% utilization and a 3.7% borrow APR, but the broadest real activity of the week: 5.6 non-faucet transfers an hour, 2.24 times the median, spread across 24 addresses.
+**PLTR.** 24% utilization and a 3.7% borrow APR, with the broadest real activity for a second week: 9 non-faucet transfers an hour, 3.75 times the median, from 41 different addresses.
 
-**TSLA.** Still the least borrowed at 15.1% utilization and a 2.3% borrow APR. Its lending traffic was mostly people supplying (40 supplies against 31 withdrawals in the sample).
+**TSLA.** Still the least borrowed at 15.1% utilization and a 2.3% borrow APR.
 
-Faucet handouts were 54.5% of the latest transfers at the median, and every token added a similar number of holders (576 to 657), which looks like reward farming, not views on individual stocks. JEV, the labeling model, is paused, so the order is by borrow utilization.
+Faucet handouts were 86% of the latest transfers at the median, and every token added a similar number of holders (915 to 975), which looks like reward farming, not views on individual stocks. JEV, the labeling model, is paused, so the order is by borrow utilization.
 
 ## How you could get alpha from this
-1. **Rate spikes after slow creep.** When a stock token's borrow rate jumps after weeks of steady utilization gains (NFLX now, at 77%), the stock underperforms SPY over the next month. Wrong if those names do no worse than peers across a year of mainnet data.
-2. **Bigger positions, not more borrowers.** Rising borrowed amounts with a flat or falling borrower count signal conviction from a few holders. Hypothesis: those weeks lead larger next-week moves in the Nasdaq stock than weeks driven by new borrowers. Wrong if the two kinds of weeks show the same move sizes.
-3. **Breadth beats volume.** Activity spread across many addresses (PLTR this week) leads above-normal Nasdaq volume the next week; activity from a handful (AMD) doesn't. Wrong if narrow and broad spikes predict volume equally.
+1. **Concentrating borrowers.** When a stock token's borrowed amount rises for weeks while its borrower count falls (NFLX now), a few large holders are pressing the position, and the stock underperforms SPY over the next month. Wrong if those weeks do no worse than peers across a year of mainnet data.
+2. **Rate plateaus after spikes.** When a borrow rate jumps and then holds flat (NFLX at 77%), the crowding has peaked and the stock's relative weakness fades over the next two weeks. Wrong if returns after plateaus match returns after the spike itself.
+3. **Breadth beats volume.** Activity spread across many addresses (PLTR, 41 this week) leads above-normal Nasdaq volume the next week; activity from a handful doesn't. Wrong if narrow and broad spikes predict volume equally.
 
 ## What this can't tell you
-It's a testnet: free tokens, reward farming, no real money. The lending market's price feed is fixed (TSLA reads $425 every week), so nothing here reacts to real prices. Each reading covers only the latest 200 transfers per stock, between 5.3 and 13.3 hours of activity. Treat all of it as hypotheses for mainnet, not signals.
+It's a testnet: free tokens, reward farming, no real money. The lending market's price feed is fixed (TSLA reads $425 every week), so nothing here reacts to real prices. Each reading covers only the latest 200 transfers per stock, between 5.4 and 10.3 hours of activity. Treat all of it as hypotheses for mainnet, not signals.
