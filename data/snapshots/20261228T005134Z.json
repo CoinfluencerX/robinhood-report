@@ -1,0 +1,191 @@
+{
+  "schema": "robinhood-report/snapshot/v1",
+  "as_of": "2026-12-28T00:51:34Z",
+  "chain": {
+    "id": 46630,
+    "name": "Robinhood Chain testnet",
+    "block": 169714242,
+    "explorer": "https://explorer.testnet.chain.robinhood.com"
+  },
+  "edel": {
+    "pool": "0x0064394b61942924d63dB20192652CddBCcA745d",
+    "oracle": "0x1fa39142101f0090BF172c7E607Ed8e76b477C9f"
+  },
+  "sample_per_ticker": 200,
+  "tickers": {
+    "TSLA": {
+      "name": "Tesla",
+      "token": "0xC9f9c86933092BbbfFF3CCb4b105A4A94bf3Bd4E",
+      "holders": 246850,
+      "lifetime_transfers": 4953867,
+      "suppliers": 25730,
+      "borrowers": 9447,
+      "oracle_price_usd": 425.0,
+      "supplied": 159957.0658,
+      "borrowed": 24188.0324,
+      "utilization": 0.1512,
+      "supplied_usd": 67981752.95,
+      "borrowed_usd": 10279913.76,
+      "supply_apr": 0.003199,
+      "borrow_apr": 0.023515,
+      "activity": {
+        "sample_size": 200,
+        "window_start": "2026-12-27T13:45:52Z",
+        "window_end": "2026-12-28T00:37:48Z",
+        "window_hours": 10.866,
+        "transfers_per_hour": 18.4,
+        "mint_share": 0.83,
+        "edel_share": 0.01,
+        "organic_share": 0.16,
+        "organic_per_hour": 2.9,
+        "organic_unique_addresses": 13,
+        "kinds": {
+          "mint": 166,
+          "organic": 32,
+          "edel": 2
+        },
+        "edel_methods": {
+          "borrow": 1,
+          "repay": 1
+        },
+        "example_tx": "0xef10e82575f49cf0c59ae7b1d9f344293631aca79a09b108bd1e822f78bb48e4"
+      }
+    },
+    "AMZN": {
+      "name": "Amazon",
+      "token": "0x5884aD2f920c162CFBbACc88C9C51AA75eC09E02",
+      "holders": 309298,
+      "lifetime_transfers": 4111602,
+      "suppliers": 13406,
+      "borrowers": 12598,
+      "oracle_price_usd": 207.0,
+      "supplied": 64034.9868,
+      "borrowed": 15913.4227,
+      "utilization": 0.2485,
+      "supplied_usd": 13255242.27,
+      "borrowed_usd": 3294078.49,
+      "supply_apr": 0.008632,
+      "borrow_apr": 0.038626,
+      "activity": {
+        "sample_size": 200,
+        "window_start": "2026-12-27T13:43:29Z",
+        "window_end": "2026-12-28T00:37:48Z",
+        "window_hours": 10.905,
+        "transfers_per_hour": 18.3,
+        "mint_share": 0.935,
+        "edel_share": 0.0,
+        "organic_share": 0.065,
+        "organic_per_hour": 1.2,
+        "organic_unique_addresses": 7,
+        "kinds": {
+          "mint": 187,
+          "organic": 13
+        },
+        "edel_methods": {},
+        "example_tx": "0xef10e82575f49cf0c59ae7b1d9f344293631aca79a09b108bd1e822f78bb48e4"
+      }
+    },
+    "PLTR": {
+      "name": "Palantir",
+      "token": "0x1FBE1a0e43594b3455993B5dE5Fd0A7A266298d0",
+      "holders": 243445,
+      "lifetime_transfers": 4002459,
+      "suppliers": 14721,
+      "borrowers": 13950,
+      "oracle_price_usd": 140.0,
+      "supplied": 95936.3922,
+      "borrowed": 23075.9744,
+      "utilization": 0.2405,
+      "supplied_usd": 13431094.9,
+      "borrowed_usd": 3230636.42,
+      "supply_apr": 0.008088,
+      "borrow_apr": 0.037388,
+      "activity": {
+        "sample_size": 200,
+        "window_start": "2026-12-27T13:45:38Z",
+        "window_end": "2026-12-28T00:42:55Z",
+        "window_hours": 10.955,
+        "transfers_per_hour": 18.3,
+        "mint_share": 0.845,
+        "edel_share": 0.0,
+        "organic_share": 0.155,
+        "organic_per_hour": 2.8,
+        "organic_unique_addresses": 15,
+        "kinds": {
+          "organic": 31,
+          "mint": 169
+        },
+        "edel_methods": {},
+        "example_tx": "0x4fc4dd9be6a0742ee076de87478a87077a922dd6efc8b5b290013565f3cb4ec0"
+      }
+    },
+    "AMD": {
+      "name": "AMD",
+      "token": "0x71178BAc73cBeb415514eB542a8995b82669778d",
+      "holders": 245000,
+      "lifetime_transfers": 4096791,
+      "suppliers": 7329,
+      "borrowers": 12164,
+      "oracle_price_usd": 214.0,
+      "supplied": 32121.8431,
+      "borrowed": 13349.1504,
+      "utilization": 0.4156,
+      "supplied_usd": 6874074.41,
+      "borrowed_usd": 2856718.18,
+      "supply_apr": 0.024074,
+      "borrow_apr": 0.064505,
+      "activity": {
+        "sample_size": 200,
+        "window_start": "2026-12-27T13:43:29Z",
+        "window_end": "2026-12-28T00:37:48Z",
+        "window_hours": 10.905,
+        "transfers_per_hour": 18.3,
+        "mint_share": 0.935,
+        "edel_share": 0.0,
+        "organic_share": 0.065,
+        "organic_per_hour": 1.2,
+        "organic_unique_addresses": 7,
+        "kinds": {
+          "mint": 187,
+          "organic": 13
+        },
+        "edel_methods": {},
+        "example_tx": "0xef10e82575f49cf0c59ae7b1d9f344293631aca79a09b108bd1e822f78bb48e4"
+      }
+    },
+    "NFLX": {
+      "name": "Netflix",
+      "token": "0x3b8262A63d25f0477c4DDE23F83cfe22Cb768C93",
+      "holders": 241026,
+      "lifetime_transfers": 3791616,
+      "suppliers": 4422,
+      "borrowers": 10717,
+      "oracle_price_usd": 83.0,
+      "supplied": 27420.7376,
+      "borrowed": 16754.7398,
+      "utilization": 0.611,
+      "supplied_usd": 2275921.22,
+      "borrowed_usd": 1390643.4,
+      "supply_apr": 0.401115,
+      "borrow_apr": 0.77051,
+      "activity": {
+        "sample_size": 200,
+        "window_start": "2026-12-27T13:42:56Z",
+        "window_end": "2026-12-28T00:37:48Z",
+        "window_hours": 10.914,
+        "transfers_per_hour": 18.3,
+        "mint_share": 0.965,
+        "edel_share": 0.0,
+        "organic_share": 0.035,
+        "organic_per_hour": 0.6,
+        "organic_unique_addresses": 7,
+        "kinds": {
+          "mint": 193,
+          "organic": 7
+        },
+        "edel_methods": {},
+        "example_tx": "0xef10e82575f49cf0c59ae7b1d9f344293631aca79a09b108bd1e822f78bb48e4"
+      }
+    }
+  }
+}

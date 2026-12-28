@@ -1,11 +1,11 @@
 {
   "schema": "robinhood-report/v1",
   "title": "franklineth's Robinhood Report",
-  "as_of": "2026-12-21T00:51:41Z",
+  "as_of": "2026-12-28T00:51:34Z",
   "chain": {
     "id": 46630,
     "name": "Robinhood Chain testnet",
-    "block": 167292800,
+    "block": 169714242,
     "explorer": "https://explorer.testnet.chain.robinhood.com"
   },
   "edel": {
@@ -33,209 +33,198 @@
     "TSLA": {
       "name": "Tesla",
       "token": "0xC9f9c86933092BbbfFF3CCb4b105A4A94bf3Bd4E",
-      "holders": 247370,
-      "lifetime_transfers": 4950018,
-      "suppliers": 25881,
-      "borrowers": 9474,
+      "holders": 246850,
+      "lifetime_transfers": 4953867,
+      "suppliers": 25730,
+      "borrowers": 9447,
       "oracle_price_usd": 425.0,
-      "supplied": 159961.8321,
-      "borrowed": 24174.1246,
-      "utilization": 0.1511,
-      "supplied_usd": 67983778.63,
-      "borrowed_usd": 10274002.98,
-      "supply_apr": 0.003196,
-      "borrow_apr": 0.023501,
+      "supplied": 159957.0658,
+      "borrowed": 24188.0324,
+      "utilization": 0.1512,
+      "supplied_usd": 67981752.95,
+      "borrowed_usd": 10279913.76,
+      "supply_apr": 0.003199,
+      "borrow_apr": 0.023515,
       "activity": {
         "sample_size": 200,
-        "window_start": "2026-12-20T05:10:08Z",
-        "window_end": "2026-12-21T00:29:01Z",
-        "window_hours": 19.315,
-        "transfers_per_hour": 10.4,
-        "mint_share": 0.885,
-        "edel_share": 0.03,
-        "organic_share": 0.085,
-        "organic_per_hour": 0.9,
-        "organic_unique_addresses": 18,
+        "window_start": "2026-12-27T13:45:52Z",
+        "window_end": "2026-12-28T00:37:48Z",
+        "window_hours": 10.866,
+        "transfers_per_hour": 18.4,
+        "mint_share": 0.83,
+        "edel_share": 0.01,
+        "organic_share": 0.16,
+        "organic_per_hour": 2.9,
+        "organic_unique_addresses": 13,
         "kinds": {
-          "edel": 6,
-          "mint": 177,
-          "organic": 17
+          "mint": 166,
+          "organic": 32,
+          "edel": 2
         },
         "edel_methods": {
-          "withdraw": 1,
-          "borrow": 4,
+          "borrow": 1,
           "repay": 1
         },
-        "example_tx": "0x3a8377081585f46d97eb0af347f89f1d0940862a36f66519940996b8378b277c"
+        "example_tx": "0xef10e82575f49cf0c59ae7b1d9f344293631aca79a09b108bd1e822f78bb48e4"
       }
     },
     "AMZN": {
       "name": "Amazon",
       "token": "0x5884aD2f920c162CFBbACc88C9C51AA75eC09E02",
-      "holders": 309888,
-      "lifetime_transfers": 4108036,
-      "suppliers": 13515,
-      "borrowers": 12631,
+      "holders": 309298,
+      "lifetime_transfers": 4111602,
+      "suppliers": 13406,
+      "borrowers": 12598,
       "oracle_price_usd": 207.0,
-      "supplied": 64024.3923,
-      "borrowed": 15901.6178,
-      "utilization": 0.2484,
-      "supplied_usd": 13253049.21,
-      "borrowed_usd": 3291634.88,
-      "supply_apr": 0.008624,
-      "borrow_apr": 0.038607,
+      "supplied": 64034.9868,
+      "borrowed": 15913.4227,
+      "utilization": 0.2485,
+      "supplied_usd": 13255242.27,
+      "borrowed_usd": 3294078.49,
+      "supply_apr": 0.008632,
+      "borrow_apr": 0.038626,
       "activity": {
         "sample_size": 200,
-        "window_start": "2026-12-20T05:08:10Z",
-        "window_end": "2026-12-21T00:29:51Z",
-        "window_hours": 19.361,
-        "transfers_per_hour": 10.3,
-        "mint_share": 0.97,
-        "edel_share": 0.01,
-        "organic_share": 0.02,
-        "organic_per_hour": 0.2,
-        "organic_unique_addresses": 4,
+        "window_start": "2026-12-27T13:43:29Z",
+        "window_end": "2026-12-28T00:37:48Z",
+        "window_hours": 10.905,
+        "transfers_per_hour": 18.3,
+        "mint_share": 0.935,
+        "edel_share": 0.0,
+        "organic_share": 0.065,
+        "organic_per_hour": 1.2,
+        "organic_unique_addresses": 7,
         "kinds": {
-          "edel": 2,
-          "mint": 194,
-          "organic": 4
+          "mint": 187,
+          "organic": 13
         },
-        "edel_methods": {
-          "borrow": 2
-        },
-        "example_tx": "0x7cb1dac7edcdcb6441d67129c6e0d4947992990363d6171a050d036f47d2a0d4"
+        "edel_methods": {},
+        "example_tx": "0xef10e82575f49cf0c59ae7b1d9f344293631aca79a09b108bd1e822f78bb48e4"
       }
     },
     "PLTR": {
       "name": "Palantir",
       "token": "0x1FBE1a0e43594b3455993B5dE5Fd0A7A266298d0",
-      "holders": 244082,
-      "lifetime_transfers": 3997869,
-      "suppliers": 14904,
-      "borrowers": 14001,
+      "holders": 243445,
+      "lifetime_transfers": 4002459,
+      "suppliers": 14721,
+      "borrowers": 13950,
       "oracle_price_usd": 140.0,
-      "supplied": 95959.1584,
-      "borrowed": 23060.4247,
-      "utilization": 0.2403,
-      "supplied_usd": 13434282.18,
-      "borrowed_usd": 3228459.45,
-      "supply_apr": 0.008074,
-      "borrow_apr": 0.037357,
+      "supplied": 95936.3922,
+      "borrowed": 23075.9744,
+      "utilization": 0.2405,
+      "supplied_usd": 13431094.9,
+      "borrowed_usd": 3230636.42,
+      "supply_apr": 0.008088,
+      "borrow_apr": 0.037388,
       "activity": {
         "sample_size": 200,
-        "window_start": "2026-12-20T09:18:31Z",
-        "window_end": "2026-12-21T00:50:59Z",
-        "window_hours": 15.541,
-        "transfers_per_hour": 12.9,
-        "mint_share": 0.6,
-        "edel_share": 0.01,
-        "organic_share": 0.39,
-        "organic_per_hour": 5.0,
-        "organic_unique_addresses": 36,
+        "window_start": "2026-12-27T13:45:38Z",
+        "window_end": "2026-12-28T00:42:55Z",
+        "window_hours": 10.955,
+        "transfers_per_hour": 18.3,
+        "mint_share": 0.845,
+        "edel_share": 0.0,
+        "organic_share": 0.155,
+        "organic_per_hour": 2.8,
+        "organic_unique_addresses": 15,
         "kinds": {
-          "organic": 78,
-          "edel": 2,
-          "mint": 120
+          "organic": 31,
+          "mint": 169
         },
-        "edel_methods": {
-          "borrow": 2
-        },
-        "example_tx": "0x381d90f8ce27fad3734dbd9cb38bdcee5f585bb72113911cb2f03bcda90148d9"
+        "edel_methods": {},
+        "example_tx": "0x4fc4dd9be6a0742ee076de87478a87077a922dd6efc8b5b290013565f3cb4ec0"
       }
     },
     "AMD": {
       "name": "AMD",
       "token": "0x71178BAc73cBeb415514eB542a8995b82669778d",
-      "holders": 245842,
-      "lifetime_transfers": 4094040,
-      "suppliers": 7378,
-      "borrowers": 12197,
+      "holders": 245000,
+      "lifetime_transfers": 4096791,
+      "suppliers": 7329,
+      "borrowers": 12164,
       "oracle_price_usd": 214.0,
-      "supplied": 32107.0267,
-      "borrowed": 13332.64,
-      "utilization": 0.4153,
-      "supplied_usd": 6870903.71,
-      "borrowed_usd": 2853184.97,
-      "supply_apr": 0.024042,
-      "borrow_apr": 0.064462,
+      "supplied": 32121.8431,
+      "borrowed": 13349.1504,
+      "utilization": 0.4156,
+      "supplied_usd": 6874074.41,
+      "borrowed_usd": 2856718.18,
+      "supply_apr": 0.024074,
+      "borrow_apr": 0.064505,
       "activity": {
         "sample_size": 200,
-        "window_start": "2026-12-20T05:08:24Z",
-        "window_end": "2026-12-21T00:30:23Z",
-        "window_hours": 19.366,
-        "transfers_per_hour": 10.3,
-        "mint_share": 0.96,
-        "edel_share": 0.02,
-        "organic_share": 0.02,
-        "organic_per_hour": 0.2,
-        "organic_unique_addresses": 4,
+        "window_start": "2026-12-27T13:43:29Z",
+        "window_end": "2026-12-28T00:37:48Z",
+        "window_hours": 10.905,
+        "transfers_per_hour": 18.3,
+        "mint_share": 0.935,
+        "edel_share": 0.0,
+        "organic_share": 0.065,
+        "organic_per_hour": 1.2,
+        "organic_unique_addresses": 7,
         "kinds": {
-          "edel": 4,
-          "mint": 192,
-          "organic": 4
+          "mint": 187,
+          "organic": 13
         },
-        "edel_methods": {
-          "borrow": 3,
-          "repay": 1
-        },
-        "example_tx": "0xf2c2df44caa0d8853d5e4331445a91b5abc5614b8dcbe17b48ef61c6b2fb2ee5"
+        "edel_methods": {},
+        "example_tx": "0xef10e82575f49cf0c59ae7b1d9f344293631aca79a09b108bd1e822f78bb48e4"
       }
     },
     "NFLX": {
       "name": "Netflix",
       "token": "0x3b8262A63d25f0477c4DDE23F83cfe22Cb768C93",
-      "holders": 241686,
-      "lifetime_transfers": 3788125,
-      "suppliers": 4440,
-      "borrowers": 10744,
+      "holders": 241026,
+      "lifetime_transfers": 3791616,
+      "suppliers": 4422,
+      "borrowers": 10717,
       "oracle_price_usd": 83.0,
-      "supplied": 27216.9647,
-      "borrowed": 16508.9882,
-      "utilization": 0.6066,
-      "supplied_usd": 2259008.07,
-      "borrowed_usd": 1370246.02,
+      "supplied": 27420.7376,
+      "borrowed": 16754.7398,
+      "utilization": 0.611,
+      "supplied_usd": 2275921.22,
+      "borrowed_usd": 1390643.4,
       "supply_apr": 0.401115,
       "borrow_apr": 0.77051,
       "activity": {
         "sample_size": 200,
-        "window_start": "2026-12-20T05:08:18Z",
-        "window_end": "2026-12-21T00:25:35Z",
-        "window_hours": 19.288,
-        "transfers_per_hour": 10.4,
+        "window_start": "2026-12-27T13:42:56Z",
+        "window_end": "2026-12-28T00:37:48Z",
+        "window_hours": 10.914,
+        "transfers_per_hour": 18.3,
         "mint_share": 0.965,
         "edel_share": 0.0,
         "organic_share": 0.035,
-        "organic_per_hour": 0.4,
-        "organic_unique_addresses": 5,
+        "organic_per_hour": 0.6,
+        "organic_unique_addresses": 7,
         "kinds": {
           "mint": 193,
           "organic": 7
         },
         "edel_methods": {},
-        "example_tx": "0xe4264bf3ce9c6ced5c23e409fdeb7d84f8ef62b41db7f70efe060db0acdca551"
+        "example_tx": "0xef10e82575f49cf0c59ae7b1d9f344293631aca79a09b108bd1e822f78bb48e4"
       }
     }
   },
   "derived": {
     "peer_median": {
-      "utilization": 0.2484,
-      "borrow_apr": 0.038607,
-      "organic_per_hour": 0.4,
-      "mint_share": 0.96
+      "utilization": 0.2485,
+      "borrow_apr": 0.038626,
+      "organic_per_hour": 1.2,
+      "mint_share": 0.935
     },
     "tickers": {
       "TSLA": {
         "utilization_rank": 5,
         "utilization_vs_peer_median_pp": -9.7,
         "borrow_apr_vs_peer_median_pp": -1.51,
-        "organic_vs_peer_median": 2.25,
-        "sample_net_borrows": 3,
-        "sample_net_supplies": -1,
+        "organic_vs_peer_median": 2.42,
+        "sample_net_borrows": 0,
+        "sample_net_supplies": 0,
         "since_prev": {
-          "from": "2026-12-14T00:48:18Z",
-          "holders": 221,
-          "borrowed": 10.9432,
-          "utilization_pp": 0.0,
+          "from": "2026-12-21T00:51:41Z",
+          "holders": -520,
+          "borrowed": 13.9078,
+          "utilization_pp": 0.01,
           "borrow_apr_pp": 0.0
         }
       },
@@ -243,13 +232,13 @@
         "utilization_rank": 3,
         "utilization_vs_peer_median_pp": 0.0,
         "borrow_apr_vs_peer_median_pp": 0.0,
-        "organic_vs_peer_median": 0.5,
-        "sample_net_borrows": 2,
+        "organic_vs_peer_median": 1.0,
+        "sample_net_borrows": 0,
         "sample_net_supplies": 0,
         "since_prev": {
-          "from": "2026-12-14T00:48:18Z",
-          "holders": 190,
-          "borrowed": 9.7907,
+          "from": "2026-12-21T00:51:41Z",
+          "holders": -590,
+          "borrowed": 11.8049,
           "utilization_pp": 0.01,
           "borrow_apr_pp": 0.0
         }
@@ -257,15 +246,15 @@
       "PLTR": {
         "utilization_rank": 4,
         "utilization_vs_peer_median_pp": -0.8,
-        "borrow_apr_vs_peer_median_pp": -0.13,
-        "organic_vs_peer_median": 12.5,
-        "sample_net_borrows": 2,
+        "borrow_apr_vs_peer_median_pp": -0.12,
+        "organic_vs_peer_median": 2.33,
+        "sample_net_borrows": 0,
         "sample_net_supplies": 0,
         "since_prev": {
-          "from": "2026-12-14T00:48:18Z",
-          "holders": 191,
-          "borrowed": 17.5445,
-          "utilization_pp": 0.01,
+          "from": "2026-12-21T00:51:41Z",
+          "holders": -637,
+          "borrowed": 15.5497,
+          "utilization_pp": 0.02,
           "borrow_apr_pp": 0.0
         }
       },
@@ -273,28 +262,28 @@
         "utilization_rank": 2,
         "utilization_vs_peer_median_pp": 16.7,
         "borrow_apr_vs_peer_median_pp": 2.59,
-        "organic_vs_peer_median": 0.5,
-        "sample_net_borrows": 2,
-        "sample_net_supplies": 0,
-        "since_prev": {
-          "from": "2026-12-14T00:48:18Z",
-          "holders": 158,
-          "borrowed": 16.4932,
-          "utilization_pp": 0.04,
-          "borrow_apr_pp": 0.01
-        }
-      },
-      "NFLX": {
-        "utilization_rank": 1,
-        "utilization_vs_peer_median_pp": 35.8,
-        "borrow_apr_vs_peer_median_pp": 73.19,
         "organic_vs_peer_median": 1.0,
         "sample_net_borrows": 0,
         "sample_net_supplies": 0,
         "since_prev": {
-          "from": "2026-12-14T00:48:18Z",
-          "holders": 191,
-          "borrowed": 242.2356,
+          "from": "2026-12-21T00:51:41Z",
+          "holders": -842,
+          "borrowed": 16.5104,
+          "utilization_pp": 0.03,
+          "borrow_apr_pp": 0.0
+        }
+      },
+      "NFLX": {
+        "utilization_rank": 1,
+        "utilization_vs_peer_median_pp": 36.2,
+        "borrow_apr_vs_peer_median_pp": 73.19,
+        "organic_vs_peer_median": 0.5,
+        "sample_net_borrows": 0,
+        "sample_net_supplies": 0,
+        "since_prev": {
+          "from": "2026-12-21T00:51:41Z",
+          "holders": -660,
+          "borrowed": 245.7516,
           "utilization_pp": 0.44,
           "borrow_apr_pp": 0.0
         }
@@ -302,7 +291,7 @@
     }
   },
   "story": {
-    "markdown": "## The headline\nNetflix borrowing kept climbing while the rest of the chain slowed to half speed. NFLX utilization rose 0.44 points to 60.7%, its biggest weekly gain yet, as 242 more tokens were borrowed. The borrower count held flat at 10,744, so the same people borrowed more, and the rate stayed at 77% a year.\n\n## What the chain shows\n**NFLX.** 35.8 points above the peer median utilization of 24.8%. Lenders slipped again to 4,440, earning 40.1%. Nearly all its latest transfers were faucet handouts (96.5%), so the borrowing again happened outside the sample window.\n\n**AMD.** Second at 41.5% utilization and a 6.4% borrow APR. Its swap activity is gone: only 2% of its latest transfers weren't faucet handouts.\n\n**AMZN.** On the peer median again: 24.8% utilization and a 3.9% borrow APR.\n\n**PLTR.** 24% utilization and a 3.7% borrow APR, and once more the only token with real trading: 39% of its latest transfers weren't faucet handouts, 5 an hour, 12.5 times the median, from 36 different addresses.\n\n**TSLA.** Still the least borrowed at 15.1% utilization and a 2.4% borrow APR, with a little non-faucet activity spread over 18 addresses.\n\nThe chain kept cooling. Most tokens did about 10 transfers an hour, so the latest 200 transfers now stretch over about 19 hours. Faucet handouts were 96% of them at the median, and each token added only 158 to 221 holders. JEV, the labeling model, is paused, so the order is by borrow utilization.\n\n## How you could get alpha from this\n1. **Steady borrowers in a cooling market.** When one stock token's borrowing keeps rising for weeks while overall chain activity falls (NFLX now), the position reflects a view on the stock, not reward farming, and the stock underperforms SPY over the next month. Wrong if those streaks do no worse than peers across a year of mainnet data.\n2. **Same borrowers, bigger size.** Weeks where borrowed amounts rise with a flat or falling borrower count lead larger next-week moves in the Nasdaq stock than weeks driven by new borrowers. Wrong if the move sizes match.\n3. **Breadth beats volume.** Activity spread across many addresses (PLTR, 36 this week) leads above-normal Nasdaq volume the next week; activity from a handful doesn't. Wrong if narrow and broad spikes predict volume equally.\n\n## What this can't tell you\nIt's a testnet: free tokens, reward farming, no real money. The lending market's price feed is fixed (TSLA reads $425 every week), so nothing here reacts to real prices. Each reading covers only the latest 200 transfers per stock, between 15.5 and 19.4 hours of activity this week. Treat all of it as hypotheses for mainnet, not signals.\n",
+    "markdown": "## The headline\nHolder counts fell for every token this week, the first broad drop in weeks, but Netflix borrowing kept climbing anyway. NFLX utilization rose 0.44 points to 61.1% as 246 more tokens were borrowed, while borrowers slipped again to 10,717.\n\n## What the chain shows\n**NFLX.** 36.2 points above the peer median utilization of about 25%, with the borrow rate holding at 77% a year and lenders earning 40.1%. Lenders thinned again to 4,422. Its latest transfers were 96.5% faucet handouts, so the extra borrowing came in a few large moves outside the sample.\n\n**AMD.** Second at 41.6% utilization and a 6.5% borrow APR. Quiet: only 6.5% of its latest transfers weren't faucet handouts, from 7 addresses.\n\n**AMZN.** On the peer median again: about 25% utilization and a 3.9% borrow APR.\n\n**PLTR.** 24% utilization and a 3.7% borrow APR. Its real activity cooled to 2.8 non-faucet transfers an hour from 15 addresses, about level with TSLA this week.\n\n**TSLA.** Still the least borrowed at 15.1% utilization and a 2.4% borrow APR, with 2.9 non-faucet transfers an hour from 13 addresses.\n\nEvery token lost holders since last week, between 520 (TSLA) and 842 (AMD). That could be farming wallets emptying out over the holidays, or the explorer recounting; one week can't tell. Faucet handouts were 93.5% of the latest transfers at the median, about 18 an hour. JEV, the labeling model, is paused, so the order is by borrow utilization.\n\n## How you could get alpha from this\n1. **Borrowing that survives an exit.** When one stock token's borrowing keeps rising in a week when holders leave every token (NFLX now), the position reflects a real view on the stock, and the stock underperforms SPY over the next month. Wrong if those names do no worse than peers across a year of mainnet data.\n2. **Same borrowers, bigger size.** Weeks where borrowed amounts rise while the borrower count falls lead larger next-week moves in the Nasdaq stock than weeks driven by new borrowers. Wrong if the move sizes match.\n3. **Holder drops as a sentiment gauge.** A drop in holders across all tokens at once reflects users leaving the platform, not views on single stocks, and should not predict any one stock's return. Wrong if the tokens that lost the most holders underperform their stocks' peers.\n\n## What this can't tell you\nIt's a testnet: free tokens, reward farming, no real money. The lending market's price feed is fixed (TSLA reads $425 every week), so nothing here reacts to real prices. Each reading covers only the latest 200 transfers per stock, about 11 hours of activity. Treat all of it as hypotheses for mainnet, not signals.\n",
     "numbers_checked": true
   },
   "disclaimer": "Robinhood Chain testnet: these are test tokens handed out by faucets, not real shares, and testnet users are often farming rewards. Treat every pattern here as a hypothesis to test, not a signal to trade. Independent research, not affiliated with Robinhood. Not investment advice."
